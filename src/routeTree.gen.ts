@@ -10,33 +10,154 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as CakesRouteImport } from './routes/cakes'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as EntertainmentRouteImport } from './routes/entertainment'
+import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as HairRouteImport } from './routes/hair'
+import { Route as MakeupRouteImport } from './routes/makeup'
+import { Route as ServicesRouteImport } from './routes/services'
+import { Route as SmallChopsRouteImport } from './routes/small-chops'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CakesRoute = CakesRouteImport.update({
+  id: '/cakes',
+  path: '/cakes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EntertainmentRoute = EntertainmentRouteImport.update({
+  id: '/entertainment',
+  path: '/entertainment',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HairRoute = HairRouteImport.update({
+  id: '/hair',
+  path: '/hair',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MakeupRoute = MakeupRouteImport.update({
+  id: '/makeup',
+  path: '/makeup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SmallChopsRoute = SmallChopsRouteImport.update({
+  id: '/small-chops',
+  path: '/small-chops',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cakes': typeof CakesRoute
+  '/contact': typeof ContactRoute
+  '/entertainment': typeof EntertainmentRoute
+  '/gallery': typeof GalleryRoute
+  '/hair': typeof HairRoute
+  '/makeup': typeof MakeupRoute
+  '/services': typeof ServicesRoute
+  '/small-chops': typeof SmallChopsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cakes': typeof CakesRoute
+  '/contact': typeof ContactRoute
+  '/entertainment': typeof EntertainmentRoute
+  '/gallery': typeof GalleryRoute
+  '/hair': typeof HairRoute
+  '/makeup': typeof MakeupRoute
+  '/services': typeof ServicesRoute
+  '/small-chops': typeof SmallChopsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/cakes': typeof CakesRoute
+  '/contact': typeof ContactRoute
+  '/entertainment': typeof EntertainmentRoute
+  '/gallery': typeof GalleryRoute
+  '/hair': typeof HairRoute
+  '/makeup': typeof MakeupRoute
+  '/services': typeof ServicesRoute
+  '/small-chops': typeof SmallChopsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/cakes'
+    | '/contact'
+    | '/entertainment'
+    | '/gallery'
+    | '/hair'
+    | '/makeup'
+    | '/services'
+    | '/small-chops'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/cakes'
+    | '/contact'
+    | '/entertainment'
+    | '/gallery'
+    | '/hair'
+    | '/makeup'
+    | '/services'
+    | '/small-chops'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/cakes'
+    | '/contact'
+    | '/entertainment'
+    | '/gallery'
+    | '/hair'
+    | '/makeup'
+    | '/services'
+    | '/small-chops'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  CakesRoute: typeof CakesRoute
+  ContactRoute: typeof ContactRoute
+  EntertainmentRoute: typeof EntertainmentRoute
+  GalleryRoute: typeof GalleryRoute
+  HairRoute: typeof HairRoute
+  MakeupRoute: typeof MakeupRoute
+  ServicesRoute: typeof ServicesRoute
+  SmallChopsRoute: typeof SmallChopsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +169,83 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cakes': {
+      id: '/cakes'
+      path: '/cakes'
+      fullPath: '/cakes'
+      preLoaderRoute: typeof CakesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/entertainment': {
+      id: '/entertainment'
+      path: '/entertainment'
+      fullPath: '/entertainment'
+      preLoaderRoute: typeof EntertainmentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hair': {
+      id: '/hair'
+      path: '/hair'
+      fullPath: '/hair'
+      preLoaderRoute: typeof HairRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/makeup': {
+      id: '/makeup'
+      path: '/makeup'
+      fullPath: '/makeup'
+      preLoaderRoute: typeof MakeupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/small-chops': {
+      id: '/small-chops'
+      path: '/small-chops'
+      fullPath: '/small-chops'
+      preLoaderRoute: typeof SmallChopsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  CakesRoute: CakesRoute,
+  ContactRoute: ContactRoute,
+  EntertainmentRoute: EntertainmentRoute,
+  GalleryRoute: GalleryRoute,
+  HairRoute: HairRoute,
+  MakeupRoute: MakeupRoute,
+  ServicesRoute: ServicesRoute,
+  SmallChopsRoute: SmallChopsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

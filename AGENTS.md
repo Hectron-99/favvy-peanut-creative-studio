@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Keep business copy and navigation lists in `src/lib/site.ts`; pages render from one source so details stay consistent.
+- Mount the shared header, drawer, footer and WhatsApp control through `src/routes/__root.tsx` so every route gets the same controls.
