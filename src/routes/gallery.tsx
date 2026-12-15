@@ -7,12 +7,15 @@ export const Route = createFileRoute("/gallery")({
   component: GalleryPage,
 });
 
-const extras: Record<string, string[]> = {
-  "/small-chops": ["Photo — puff-puff", "Photo — party food tray"],
-  "/cakes": ["Photo — wedding cake", "Photo — birthday cake"],
-  "/hair": ["Photo — knotless braids", "Photo — wig styling"],
-  "/makeup": ["Photo — glam makeup", "Photo — natural makeup"],
-  "/entertainment": ["Photo — film set", "Photo — character performance"],
+const extras: Record<string, Array<{ caption: string; image?: string }>> = {
+  "/small-chops": [{ caption: "Photo — puff-puff" }, { caption: "Photo — party food tray" }],
+  "/cakes": [
+    { caption: "Chocolate celebration cake", image: "/images/chocolate-cake.jpg" },
+    { caption: "Red rose birthday cake", image: "/images/birthday-cake.jpg" },
+  ],
+  "/hair": [{ caption: "Photo — knotless braids" }, { caption: "Photo — wig styling" }],
+  "/makeup": [{ caption: "Photo — glam makeup" }, { caption: "Photo — natural makeup" }],
+  "/entertainment": [{ caption: "Photo — film set" }, { caption: "Photo — character performance" }],
 };
 
 function GalleryPage() {
@@ -22,7 +25,14 @@ function GalleryPage() {
       {services.map((s) => (
         <section key={s.to} className="mt-16 border-t border-divider pt-8">
           <h2 className="font-display text-3xl">{s.title}</h2>
-          <div className="mt-8 grid gap-4 sm:grid-cols-3">{[s.photo, ...(extras[s.to] ?? [])].map((c) => <Photo key={c} caption={c} />)}</div>
+          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            {[
+              { caption: s.photo, image: s.image },
+              ...(extras[s.to] ?? []),
+            ].map((photo) => (
+              <Photo key={photo.caption} caption={photo.caption} src={photo.image} />
+            ))}
+          </div>
         </section>
       ))}
     </main>

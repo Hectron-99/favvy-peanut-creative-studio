@@ -21,6 +21,7 @@ export type Service = {
   title: string;
   short: string;
   photo: string;
+  image?: string;
   intro: string;
   items: string[];
   extraTitle?: string;
@@ -33,6 +34,7 @@ export const services: Service[] = [
     title: "Small Chops & Snacks",
     short: "Fresh, tasty small chops and party trays made for every kind of gathering.",
     photo: "Photo — small chops tray",
+    image: "/images/small-chops.jpg",
     intro: "Small-chop packages and food trays for birthdays, weddings, parties, meetings and ceremonies.",
     items: ["Samosa", "Puff-puff", "Nigerian meat pie", "Sausage rolls", "Fish rolls", "Chin chin", "Buns", "Doughnuts", "Scotch eggs", "Coconut candy", "Plantain chips", "Popcorn", "Mini pizza", "Mini burgers", "Chicken wings", "Grilled chicken", "Peppered gizzard", "Peppered meat", "Barbecue", "Fish fingers", "Sweet potato fries", "Yam chips"],
   },
@@ -41,6 +43,7 @@ export const services: Service[] = [
     title: "Cakes & Decoration",
     short: "Beautiful, delicious cakes designed around your celebration.",
     photo: "Photo — decorated cake",
+    image: "/images/birthday-cake.jpg",
     intro: "Celebration cakes and customized designs, made to suit your moment and your taste.",
     items: ["Birthday cakes", "Wedding cakes", "Anniversary cakes", "Graduation cakes", "Baby shower cakes", "Bridal shower cakes", "Children's birthday cakes", "Corporate cakes", "Customized cakes and designs"],
     extraTitle: "Flavors",

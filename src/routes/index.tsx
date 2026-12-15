@@ -20,7 +20,7 @@ function Index() {
       <section className="grid gap-x-10 gap-y-16 border-t border-divider pt-16 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((s) => (
           <article key={s.to}>
-            <Photo caption={s.photo} />
+            <Photo caption={s.photo} src={s.image} />
             <h2 className="mt-6 font-display text-3xl">{s.title}</h2>
             <p className="mt-3 text-muted-foreground">{s.short}</p>
             <Link to={s.to} className="mt-4 inline-block text-primary">See more →</Link>

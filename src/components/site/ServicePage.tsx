@@ -7,7 +7,7 @@ export function ServicePage({ service }: { service: Service }) {
       <p className="eyebrow">Favvy service</p>
       <h1 className="mt-3 font-display text-5xl leading-tight sm:text-7xl">{service.title}</h1>
       <p className="mt-6 max-w-2xl text-lg text-muted-foreground">{service.intro}</p>
-      <Photo caption={service.photo} className="mt-12 aspect-[16/10] sm:aspect-[21/9]" />
+      <Photo caption={service.photo} src={service.image} className="mt-12 aspect-[16/10] sm:aspect-[21/9]" />
       <section className="mt-16 grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
         {service.items.map((item) => (
           <div key={item} className="border-t border-divider py-6">
