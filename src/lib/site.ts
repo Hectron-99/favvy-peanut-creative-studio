@@ -1,3 +1,13 @@
+import hairBeadBobFront from "@/assets/hair-bead-bob-front.asset.json";
+import hairBeadBobSide from "@/assets/hair-bead-bob-side.asset.json";
+import hairCurlyBob from "@/assets/hair-curly-bob.asset.json";
+import hairHeartBraidsBun from "@/assets/hair-heart-braids-bun.asset.json";
+import hairHighBunBack from "@/assets/hair-high-bun-back.asset.json";
+import hairHighBunSide from "@/assets/hair-high-bun-side.asset.json";
+import hairOrangeBunSwirl from "@/assets/hair-orange-bun-swirl.asset.json";
+import hairSwirlCornrow from "@/assets/hair-swirl-cornrow.asset.json";
+import hairZigzagCornrow from "@/assets/hair-zigzag-cornrow.asset.json";
+
 export const phone = "09060216385";
 export const whatsappUrl = "https://wa.me/2349060216385";
 
@@ -22,11 +32,27 @@ export type Service = {
   short: string;
   photo: string;
   image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   intro: string;
   items: string[];
   extraTitle?: string;
   extra?: string[];
 };
+
+export const hairPhotos = [
+  { caption: "Beaded bob — front view", image: hairBeadBobFront.url, width: 720, height: 1279 },
+  { caption: "Beaded bob — side view", image: hairBeadBobSide.url, width: 720, height: 1279 },
+  { caption: "Curly bob", image: hairCurlyBob.url, width: 720, height: 820 },
+  { caption: "Heart braids bun", image: hairHeartBraidsBun.url, width: 720, height: 1279 },
+  { caption: "High bun — back view", image: hairHighBunBack.url, width: 720, height: 1279 },
+  { caption: "High bun — side view", image: hairHighBunSide.url, width: 720, height: 1060 },
+  { caption: "Orange bun swirl", image: hairOrangeBunSwirl.url, width: 720, height: 1279 },
+  { caption: "Swirl cornrow", image: hairSwirlCornrow.url, width: 720, height: 1279 },
+  { caption: "Zigzag cornrow", image: hairZigzagCornrow.url, width: 720, height: 1279 },
+] as const;
+
+const featuredHairPhoto = hairPhotos[0];
 
 export const services: Service[] = [
   {
@@ -53,7 +79,10 @@ export const services: Service[] = [
     to: "/hair",
     title: "Hair Dressing & Styling",
     short: "Neat braids, wigs, natural styles and hair care for every look.",
-    photo: "Photo — braided hairstyle",
+    photo: featuredHairPhoto.caption,
+    image: featuredHairPhoto.image,
+    imageWidth: featuredHairPhoto.width,
+    imageHeight: featuredHairPhoto.height,
     intro: "Professional hairstyling, wig services and hair care delivered with neatness and creativity.",
     items: ["Braiding", "Knotless braids", "Ghana weaving", "Cornrows", "All-back hairstyles", "Twist hairstyles", "Crochet braids", "Wig installation", "Wig styling", "Wig revamping", "Hair washing", "Hair treatment", "Hair packing", "Ponytail styling", "Natural hair styling", "Hair attachment styling", "Hair fixing and maintenance"],
   },
