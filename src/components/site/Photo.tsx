@@ -1,6 +1,9 @@
+import type { ReactNode } from "react";
+
 export function Photo({
   caption,
   src,
+  illustration,
   className = "",
   aspectClass = "aspect-[4/3]",
   width,
@@ -9,6 +12,7 @@ export function Photo({
 }: {
   caption: string;
   src?: string | undefined;
+  illustration?: ReactNode;
   className?: string;
   aspectClass?: string;
   width?: number | undefined;
@@ -27,6 +31,11 @@ export function Photo({
           {...(height !== undefined ? { height } : {})}
           {...(highPriority ? { fetchPriority: "high" as const } : {})}
         />
+      )}
+      {!src && illustration && (
+        <div className="absolute inset-0 flex items-center justify-center text-gold">
+          <div className="h-[38%] w-[38%] min-h-24 min-w-24">{illustration}</div>
+        </div>
       )}
       <span className="relative z-10 text-[0.65rem] font-medium uppercase tracking-[0.2em] text-white drop-shadow-md">
         {caption}
