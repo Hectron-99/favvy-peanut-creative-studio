@@ -98,7 +98,7 @@ export const services: Service[] = [
     to: "/entertainment",
     title: "Acting & Entertainment",
     short: "Expressive acting, drama and storytelling for screen, stage and social media.",
-    photo: "Photo — stage performance",
+    photo: "Acting & Entertainment",
     intro: "Creative performances and storytelling for productions, events, brands and audiences.",
     items: ["Acting in movies", "Drama/stage performances", "Nollywood productions", "Short films", "Emotional acting", "Educational drama", "Inspirational storytelling", "Theatre performances", "Skits/creative videos", "Character interpretation", "Script development", "Social media entertainment", "Promotional acting/advertisements"],
   },
