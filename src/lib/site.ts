@@ -90,7 +90,7 @@ export const services: Service[] = [
     to: "/makeup",
     title: "Makeup & Beauty",
     short: "Soft, natural, glam and creative makeup for your special occasions.",
-    photo: "Photo — bridal makeup",
+    photo: "Makeup & Beauty",
     intro: "Makeup looks for celebrations, camera moments, the stage and everyday confidence.",
     items: ["Birthday makeup", "Bridal makeup", "Traditional wedding makeup", "Casual makeup", "Dinner makeup", "Photoshoot makeup", "Graduation makeup", "Party makeup", "Natural makeup", "Glam makeup", "Soft makeup", "Stage/theatrical makeup", "Creative makeup", "Special occasion makeup"],
   },
