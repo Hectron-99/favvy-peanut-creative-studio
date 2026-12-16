@@ -1,7 +1,13 @@
 import { Photo } from "./Photo";
+import { MakeupMark, MasksMark } from "./ServiceMarks";
 import type { Service } from "@/lib/site";
 
 export function ServicePage({ service }: { service: Service }) {
+  const illustration =
+    service.to === "/makeup" ? <MakeupMark className="h-full w-full" /> :
+    service.to === "/entertainment" ? <MasksMark className="h-full w-full" /> :
+    undefined;
+
   return (
     <main className="mx-auto max-w-6xl px-5 pt-10 sm:px-8">
       <p className="eyebrow">Favvy service</p>
@@ -10,6 +16,7 @@ export function ServicePage({ service }: { service: Service }) {
       <Photo
         caption={service.photo}
         src={service.image}
+        illustration={illustration}
         className="mt-12"
         aspectClass={service.to === "/hair" ? "aspect-[3/4]" : "aspect-[16/10] sm:aspect-[21/9]"}
         width={service.imageWidth}
