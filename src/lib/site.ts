@@ -7,6 +7,8 @@ import hairHighBunSide from "@/assets/hair-high-bun-side.asset.json";
 import hairOrangeBunSwirl from "@/assets/hair-orange-bun-swirl.asset.json";
 import hairSwirlCornrow from "@/assets/hair-swirl-cornrow.asset.json";
 import hairZigzagCornrow from "@/assets/hair-zigzag-cornrow.asset.json";
+import makeupPortrait from "@/assets/makeup-portrait.jpg.asset.json";
+import actingPortrait from "@/assets/acting-portrait.jpg.asset.json";
 
 export const phone = "09060216385";
 export const whatsappUrl = "https://wa.me/2349060216385";
@@ -90,16 +92,22 @@ export const services: Service[] = [
     to: "/makeup",
     title: "Makeup & Beauty",
     short: "Soft, natural, glam and creative makeup for your special occasions.",
-    photo: "Makeup & Beauty",
-    intro: "Makeup looks for celebrations, camera moments, the stage and everyday confidence.",
+    photo: "Makeup & beauty portrait",
+    image: makeupPortrait.url,
+    imageWidth: 135,
+    imageHeight: 185,
+    intro: "Beauty is about confidence, creativity and expressing yourself. We offer makeup services for different occasions.",
     items: ["Birthday makeup", "Bridal makeup", "Traditional wedding makeup", "Casual makeup", "Dinner makeup", "Photoshoot makeup", "Graduation makeup", "Party makeup", "Natural makeup", "Glam makeup", "Soft makeup", "Stage/theatrical makeup", "Creative makeup", "Special occasion makeup"],
   },
   {
     to: "/entertainment",
     title: "Acting & Entertainment",
     short: "Expressive acting, drama and storytelling for screen, stage and social media.",
-    photo: "Acting & Entertainment",
-    intro: "Creative performances and storytelling for productions, events, brands and audiences.",
+    photo: "Acting and storytelling portrait",
+    image: actingPortrait.url,
+    imageWidth: 131,
+    imageHeight: 138,
+    intro: "Beyond business, Favvy Peanut is also a creative entertainment brand. We are passionate about acting, storytelling, theatre and film production.",
     items: ["Acting in movies", "Drama/stage performances", "Nollywood productions", "Short films", "Emotional acting", "Educational drama", "Inspirational storytelling", "Theatre performances", "Skits/creative videos", "Character interpretation", "Script development", "Social media entertainment", "Promotional acting/advertisements"],
   },
 ];

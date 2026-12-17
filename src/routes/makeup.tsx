@@ -3,7 +3,7 @@ import { ServicePage } from "@/components/site/ServicePage";
 import { getService, pageHead } from "@/lib/site";
 
 export const Route = createFileRoute("/makeup")({
-  head: () => pageHead("Makeup", "Bridal, glam, natural and special occasion makeup."),
+  head: () => pageHead("Makeup", getService("/makeup").intro),
   component: MakeupPage,
 });
 
